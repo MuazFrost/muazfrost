@@ -1,0 +1,83 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200"
+     height="510"
+     viewBox="0 0 1200 510">
+
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B6914"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="shade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ANIMATED BACKGROUND -->
+  <image
+    x="0"
+    y="0"
+    width="1200"
+    height="510"
+    xlink:href="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjhvdGxiYmY4amxhcjNuZzBma3M0bWpxdGthcnM3cTBjNzFqOTlzMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6nV7TNao5ii3q9vW/giphy.gif"
+    preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- DARK OVERLAY -->
+  <rect
+    x="0"
+    y="0"
+    width="1200"
+    height="510"
+    fill="url(#shade)"/>
+
+  <!-- MAIN TITLE -->
+  <text
+    x="600"
+    y="270"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="76"
+    font-weight="bold"
+    letter-spacing="3"
+    fill="url(#gold)"
+    stroke="#2A1B00"
+    stroke-width="1.5"
+    paint-order="stroke"
+    filter="url(#glow)">
+    MUAZ IKHWANUL
+  </text>
+
+  <!-- SUBTITLE -->
+  <text
+    x="600"
+    y="320"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="19"
+    letter-spacing="5"
+    fill="#FFFFFF">
+    PROGRAMMER | TECH EXPLORER | CYBERSECURITY
+  </text>
+
+  <!-- GOLD DECORATION -->
+  <rect
+    x="450"
+    y="350"
+    width="300"
+    height="2"
+    fill="url(#gold)"/>
+
+</svg>
