@@ -80,9 +80,6 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 </div>
 
-<details open>
-<summary><b>🏅 VIEW ALL COMPETITION ACHIEVEMENTS</b></summary>
-
 | No. | Competition | Achievement |
 |:---:|---|:---:|
 | 01 | POLYCC DEEP RACER 2023 | — |
