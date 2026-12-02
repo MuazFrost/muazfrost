@@ -30,7 +30,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=75&section=header&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20ABOUT%20ME&fontSize=35&fontColor=00D9FF&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=45&section=header&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20ABOUT%20ME&fontSize=20&fontColor=00D9FF&fontAlign=50" />
 
 <br/>
 
@@ -56,7 +56,7 @@ As a programming teacher, I am passionate about sharing knowledge and guiding st
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=75&section=header&text=%F0%9F%92%BB%20MY%20SKILLS&fontSize=35&fontColor=00D9FF&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=45&section=header&text=%F0%9F%92%BB%20MY%20SKILLS&fontSize=20&fontColor=00D9FF&fontAlign=50" />
 
 <br/>
 
@@ -70,7 +70,7 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=75&section=header&text=%F0%9F%8F%86%20ACHIEVEMENT%20ARCHIVE&fontSize=35&fontColor=00D9FF&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=45&section=header&text=%F0%9F%8F%86%20ACHIEVEMENT%20ARCHIVE&fontSize=20&fontColor=00D9FF&fontAlign=50" />
 
 <br/>
 
@@ -79,6 +79,9 @@ Whether it is teaching them basic programming concepts,database design or helpin
 <img src="https://img.shields.io/badge/ACHIEVEMENT-86%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
 
 </div>
+
+<details open>
+<summary><b>🏅 VIEW ALL COMPETITION ACHIEVEMENTS</b></summary>
 
 | No. | Competition | Achievement |
 |:---:|---|:---:|
@@ -175,18 +178,19 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=75&section=header&text=%F0%9F%93%8A%20GITHUB%20ANALYTICS&fontSize=35&fontColor=00D9FF&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=45&section=header&text=%F0%9F%93%8A%20GITHUB%20ANALYTICS&fontSize=20&fontColor=00D9FF&fontAlign=50" />
 
 
 <img width="75%" src="https://streak-stats.demolab.com?user=MuazFrost&theme=dark&hide_border=true&background=030712&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF&sideLabels=E2E8F0&dates=94A3B8" />
 
 
+</div>
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=75&section=header&text=%F0%9F%8C%90%20LET%27S%20CONNECT&fontSize=35&fontColor=00D9FF&fontAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:123B68&height=45&section=header&text=%F0%9F%8C%90%20LET%27S%20CONNECT&fontSize=20&fontColor=00D9FF&fontAlign=50" />
 
 ### 📬 MARI BERHUBUNG
 
