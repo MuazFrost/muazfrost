@@ -76,7 +76,7 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 ### FORGED IN COMPETITION • BUILT TO DOMINATE • DRIVEN TO INNOVATE
 
-<img src="https://img.shields.io/badge/ACHIEVEMENT-86%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/ACHIEVEMENT-88%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
 
 </div>
 
@@ -168,6 +168,8 @@ Whether it is teaching them basic programming concepts,database design or helpin
 | 84 | CODE NECTION | — |
 | 85 | ASEAN-JAPAN CYBER SEA GAME 2026 | 🥉 3rd |
 | 86 | IDENTICODE CTF | 7th |
+| 87 | BIOS CTF 2026 | 347th |
+| 88 | OBLIVION-THE ULTIMATE CAPTURE THE FLAG COMPETITION | — |
 
 </details>
 
