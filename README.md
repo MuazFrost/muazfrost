@@ -76,7 +76,7 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 ### FORGED IN COMPETITION • BUILT TO DOMINATE • DRIVEN TO INNOVATE
 
-<img src="https://img.shields.io/badge/ACHIEVEMENT-88%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/ACHIEVEMENT-89%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
 
 </div>
 
