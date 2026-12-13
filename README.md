@@ -168,8 +168,9 @@ Whether it is teaching them basic programming concepts,database design or helpin
 | 84 | CODE NECTION | — |
 | 85 | ASEAN-JAPAN CYBER SEA GAME 2026 | 🥉 3rd |
 | 86 | IDENTICODE CTF | 7th |
-| 87 | BIOS CTF 2026 | 347th |
+| 87 | BIOS CTF 2026 | 386th |
 | 88 | OBLIVION-THE ULTIMATE CAPTURE THE FLAG COMPETITION | — |
+| 89 | NATIONAL PROGRAMMING COMPETITION (NPC) | 21st |
 
 </details>
 
