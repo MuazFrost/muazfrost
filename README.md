@@ -76,7 +76,7 @@ Whether it is teaching them basic programming concepts,database design or helpin
 
 ### FORGED IN COMPETITION • BUILT TO DOMINATE • DRIVEN TO INNOVATE
 
-<img src="https://img.shields.io/badge/ACHIEVEMENT-93%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/ACHIEVEMENT-90%20EVENTS-030712?style=for-the-badge&logo=hackthebox&logoColor=00D9FF" />
 
 </div>
 
@@ -169,12 +169,9 @@ Whether it is teaching them basic programming concepts,database design or helpin
 | 85 | IDENTICODE CTF | 7th |
 | 86 | BIOS CTF 2026 | 386th |
 | 87 | OBLIVION-THE ULTIMATE CAPTURE THE FLAG COMPETITION | — |
-| 88 | INTERNATIONAL MACHINE LEARNING COMPETITION | — |
-| 89 | INTERNATIONAL CHEMISTRY COMPETITION | — |
-| 90 | ASEAN STARQUEST CTF | — |
-| 91 | INTERNATIONAL ASTRONOMY AND ASTROPHYSICS COMPETITION | — |  
-| 92 | NATIONAL PROGRAMMING COMPETITION (NPC) | 21st |
-| 93 | INTERNATIONAL PROGRAMMING COMPETITION (IPC) | 13th |
+| 88 | ASEAN STARQUEST CTF | — |
+| 89 | NATIONAL PROGRAMMING COMPETITION (NPC) | 21st |
+| 90 | INTERNATIONAL PROGRAMMING COMPETITION (IPC) | 13th |
 
 </details>
 
