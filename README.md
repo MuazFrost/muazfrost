@@ -174,7 +174,7 @@ Whether it is teaching them basic programming concepts,database design or helpin
 | 90 | ASEAN STARQUEST CTF | — |
 | 91 | INTERNATIONAL ASTRONOMY AND ASTROPHYSICS COMPETITION | — |  
 | 92 | NATIONAL PROGRAMMING COMPETITION (NPC) | 21st |
-| 93 | INTERNATIONAL PROGRAMMING COMPETITION | 13th |
+| 93 | INTERNATIONAL PROGRAMMING COMPETITION (IPC) | 13th |
 
 </details>
 
